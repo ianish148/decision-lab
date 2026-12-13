@@ -1,0 +1,16 @@
+/dataset/
+/data/
+/models/
+*.zip
+*.sqlite
+*.onnx
+.env*
+.venv/
+__pycache__/
+*.pyc
+/output.csv
+/Decision Lab.html
+/log.txt
+/agent-trace/
+/code/evaluation/*.jsonl
+/code/evaluation/*.md
